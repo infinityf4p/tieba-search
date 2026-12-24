@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package tieba;
+
+// 只保留实际会发送的字段。登录用的 BDUSS、tbs、stoken 故意删掉并占住编号，
+// 这样代码里根本没有地方可以填登录信息。
+message CommonRequest {
+  reserved 10, 11, 30;
+  reserved "BDUSS", "tbs", "stoken";
+
+  int32 _client_type = 1;
+  string _client_version = 2;
+  string _client_id = 3;
+  string from = 6;
+  string cuid = 7;
+  int32 net_type = 12;
+  string pversion = 24;
+  string cuid_galaxy2 = 32;
+  string user_agent = 62;
+}

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package tieba;
+
+import "tieba_search/_proto/Agree.proto";
+import "tieba_search/_proto/Lbs.proto";
+import "tieba_search/_proto/PbContent.proto";
+import "tieba_search/_proto/User.proto";
+
+message SubPostList {
+  uint64 id = 1;
+  repeated PbContent content = 2;
+  uint32 time = 3;
+  int64 author_id = 4;
+  string title = 5;
+  uint32 floor = 6;
+  User author = 7;
+  Agree agree = 9;
+  Lbs location = 10;
+}

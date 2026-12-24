@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package tieba.pbFloor;
+
+import "tieba_search/_proto/Error.proto";
+import "tieba_search/_proto/Page.proto";
+import "tieba_search/_proto/Post.proto";
+import "tieba_search/_proto/SimpleForum.proto";
+import "tieba_search/_proto/SubPostList.proto";
+import "tieba_search/_proto/ThreadInfo.proto";
+
+message PbFloorResponseData {
+  tieba.Page page = 1;
+  reserved 2; // anti：只有写操作用的 tbs，不解析
+  tieba.Post post = 3;
+  repeated tieba.SubPostList subpost_list = 4;
+  tieba.ThreadInfo thread = 5;
+  tieba.SimpleForum forum = 6;
+}
+
+message PbFloorResponse {
+  tieba.Error error = 1;
+  PbFloorResponseData data = 2;
+}
