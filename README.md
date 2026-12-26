@@ -26,10 +26,10 @@
 
 ### 手动安装
 
-项目尚未发布到 PyPI，请直接从 GitHub 安装。先准备好 [uv](https://docs.astral.sh/uv/getting-started/installation/) 和 [Git](https://git-scm.com/downloads)。如果本机没有 Python 3.11 或更高版本，uv 会自动下载。
+先准备好 [uv](https://docs.astral.sh/uv/getting-started/installation/)。如果本机没有 Python 3.11 或更高版本，uv 会自动下载。
 
 ```sh
-uv tool install git+https://github.com/infinityf4p/tieba-search
+uv tool install tieba-search
 tieba-search --version
 ```
 
@@ -136,6 +136,6 @@ uv run ruff check
 
 ## 许可与致谢
 
-本项目采用 [GPL-3.0-only](LICENSE) 许可证。
+本项目采用 [GPL-3.0-only](https://github.com/infinityf4p/tieba-search/blob/main/LICENSE) 许可证。
 
 请求构造、签名、数据解析和表情映射移植自 [TiebaPure-iOS](https://github.com/infinityf4p/TiebaPure-iOS)，部分接口细节参考了 [aiotieba](https://github.com/lumina37/aiotieba)。TiebaPure 早期开发时参考了 [TiebaLite](https://github.com/HuanCheng65/TiebaLite)。
